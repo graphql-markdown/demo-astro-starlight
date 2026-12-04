@@ -14,19 +14,19 @@
     "postinstall": "npm run doc"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@catppuccin/starlight": "^2.1.0",
     "@graphql-markdown/cli": "^1.3.1",
     "@graphql-markdown/formatters": "^1.3.1",
     "@graphql-markdown/graphql": "^1.4.1",
     "@graphql-markdown/printer-legacy": "^1.21.1",
-    "@graphql-tools/url-loader": "^10.0.9",
+    "@graphql-tools/url-loader": "^10.0.10",
     "astro": "^7.4.13",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@argos-ci/playwright": "^7.10.2",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "serve": "^14.2.8"
   }
 }
